@@ -42,6 +42,7 @@ export const sponsorConfig: SponsorConfig = {
 		},
 	],
 	sponsors: [
+		{ name: "方舟土木佬", amount: "感谢支持", date: "2026-06-21" },
 		{ name: "道九闲歌", amount: "感谢支持", date: "2026-05-19" },
 		{ name: "匿名用户", amount: "感谢支持", date: "2025-10-01" },
 		{ name: "旦那曦曦", amount: "感谢支持", date: "2026-05-14" },
