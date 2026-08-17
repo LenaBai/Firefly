@@ -63,7 +63,7 @@ export const sponsorConfig: SponsorConfig = {
 		{ name: "寂如夜静如水", amount: "感谢支持", date: "2026-05-22" },
 		{ name: "塵曦🔹🔸🔷心🔶", amount: "感谢支持", date: "2026-08-17" },
 		{ name: "不会俄挺不改名", amount: "感谢支持", date: "2026-8-07" },
-		{ name: "人类", amount: "感谢支持", date: "2025-12-19" },
+		{ name: "inknoyzty", amount: "感谢支持", date: "2025-12-19" },
 		{ name: "我活到头了", amount: "感谢支持", date: "2026-06-17" },
 		{ name: "AP", amount: "感谢支持", date: "2026-08-07" },
 		{ name: "非金厨", amount: "感谢支持", date: "2026-06-28" },
